@@ -6,7 +6,7 @@ An art project I first imagined around 2005, remade for today's browser.
 
 ## Concept
 
-The sky makes no sound. In Japanese, "sora" (空, sky) is also "kuu" (空, emptiness).
+The sky makes no sound. In Japanese, the word for sky is "sora" (空), and the same character is read "kū" (空) — emptiness. This piece lives in that double meaning: sky and emptiness at once.
 In a gap where there should be nothing, people hear sounds through imagination. It is not that there is nothing — there is a sound that reaches us.
 
 The original idea was to photograph people holding balloons, ask them to put into words what they heard from the balloon's vibration, and have them hold a board with those words written on it. A concept of knowing the sky — knowing emptiness.
