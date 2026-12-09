@@ -28,7 +28,7 @@ What changes the viewpoint is the one looking. The phenomenon itself does not ch
 - Please do not copy the whole thing and redistribute or republish it as-is
 - If you would like to use it in a work or exhibition, please get in touch
 
-© 2026
+© 2026 momo
 
 ---
 
@@ -60,4 +60,4 @@ What changes the viewpoint is the one looking. The phenomenon itself does not ch
 - 丸ごとコピーして、そのまま再配布・公開することはやめてください
 - 作品や展示などで使いたいときは、ご連絡ください
 
-© 2026
+© 2026 momo
